@@ -1,10 +1,30 @@
 {
-  "updated_at": "2026-12-23T14:04:51+07:00",
+  "updated_at": "2026-12-24T15:55:30+07:00",
   "gift_codes": [
     {
-      "code": "CGLHO2123",
-      "expires_at": "2026-12-23T22:30:00+07:00",
-      "source": "Ngoc Gian Truyen Tin"
+      "code": "C1404SN13207390YSd",
+      "expires_at": "2026-12-31T22:30:00+07:00",
+      "source": "Dieu Uoc Giang Sinh test TEST42 vi tri 1"
+    },
+    {
+      "code": "TEST42FAKE2XXXXXX",
+      "expires_at": "2026-12-25T22:30:00+07:00",
+      "source": "Ma bia test TEST42 vi tri 2"
+    },
+    {
+      "code": "C1405Lh13212652mEf",
+      "expires_at": "2026-12-31T22:30:00+07:00",
+      "source": "Livestream 24/12 test TEST42 vi tri 3"
+    },
+    {
+      "code": "TEST42FAKE4XXXXXX",
+      "expires_at": "2026-12-25T22:30:00+07:00",
+      "source": "Ma bia test TEST42 vi tri 4"
+    },
+    {
+      "code": "TEST42FAKE5XXXXXX",
+      "expires_at": "2026-12-25T22:30:00+07:00",
+      "source": "Ma bia test TEST42 vi tri 5"
     },
     {
       "code": "TIENTHUONGTUTIEN",
