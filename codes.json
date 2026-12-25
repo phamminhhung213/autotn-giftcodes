@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T22:07:24+07:00",
+  "updated_at": "2026-12-25T22:12:31+07:00",
   "gift_codes": [
     {
       "code": "TESTGIT2026",
@@ -8,6 +8,11 @@
     {
       "code": "BYETHANKS2026",
       "expires_at": "2026-12-28T22:03:36+07:00"
+    },
+    {
+      "code": "GIANGSINHVUIII2412",
+      "expires_at": "2026-12-30T22:30:00+07:00",
+      "source": "fanpage Tiên Nghịch Mobile - JoyGames 25/12/2026"
     }
   ]
 }
