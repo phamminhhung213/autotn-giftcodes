@@ -1,4 +1,9 @@
 {
-  "updated_at": "2026-12-24T16:13:22+07:00",
-  "gift_codes": []
+  "updated_at": "2026-12-25T22:03:36+07:00",
+  "gift_codes": [
+    {
+      "code": "BYETHANKS2026",
+      "expires_at": "2026-12-28T22:03:36+07:00"
+    }
+  ]
 }
